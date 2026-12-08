@@ -310,7 +310,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
 
               boxShadow: [
                 BoxShadow(
-                  color: Colors.blue.withOpacity(0.15),
+                  color: Colors.blue.withValues(alpha: 0.15),
                   blurRadius: 8,
                   offset: const Offset(0, 3),
                 ),
@@ -431,7 +431,7 @@ class _KelolaKaryawanPageState extends State<KelolaKaryawanPage> {
 
                         boxShadow: [
                           BoxShadow(
-                            color: Colors.black.withOpacity(0.05),
+                            color: Colors.black.withValues(alpha: 0.05),
                             blurRadius: 6,
                             offset: const Offset(0, 2),
                           ),
